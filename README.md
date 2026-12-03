@@ -5,10 +5,12 @@ SCHEMATIC
 <img width="1190" height="845" alt="SCH_Schematic1_1-P1_2025-02-14" src="https://github.com/user-attachments/assets/3a67d655-120e-452d-aa60-d5838711d9a3" />
 
 TOP LAYER
+
 <img width="376" height="524" alt="image" src="https://github.com/user-attachments/assets/cb606a15-21cc-43d1-9654-51764bfb542a" />
 
 
 BOTTOM LAYER
+
 <img width="373" height="514" alt="image" src="https://github.com/user-attachments/assets/15f94484-5afd-49f9-ba28-f975ba2a6e94" />
 
 BARE PCB
